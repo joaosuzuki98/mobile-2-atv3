@@ -11,3 +11,4 @@ E então rode o projeto
 ```bash
 flutter run
 ```
+Escolha opção de rodar no Linux
